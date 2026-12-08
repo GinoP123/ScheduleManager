@@ -24,11 +24,11 @@ def get_event_template(summary):
     event_body = {
         'summary': summary,
         'start': {
-            'dateTime': f'{today}T17:00:00-07:00',
+            'dateTime': f'{today}T17:00:00',
             'timeZone': settings.TIMEZONE,
         },
         'end': {
-            'dateTime': f'{today}T23:59:00-07:00',
+            'dateTime': f'{today}T23:59:00',
             'timeZone': settings.TIMEZONE,
         },
     }
